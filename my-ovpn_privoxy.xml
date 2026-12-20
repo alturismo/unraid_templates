@@ -25,7 +25,7 @@ use socks on ip:1080</Overview>
   <Category>Network:Proxy</Category>
   <WebUI/>
   <TemplateURL>https://github.com/alturismo/unraid_templates/blob/master/my-ovpn_privoxy.xml</TemplateURL>
-  <Icon>https://www.heise.de/download/media/openvpn-22153/openvpn-logo_1-1-30.png</Icon>
+  <Icon>https://raw.githubusercontent.com/alturismo/unraid_templates/master/images/my-ovpn_privoxy-icon.png</Icon>
   <ExtraParams>--cap-add=NET_ADMIN --device /dev/net/tun --sysctl net.ipv6.conf.all.disable_ipv6=0 --dns=8.8.8.8</ExtraParams>
   <PostArgs/>
   <CPUset/>
